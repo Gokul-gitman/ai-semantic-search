@@ -1,0 +1,6 @@
+flask
+numpy
+faiss-cpu
+requests
+pickle-mixin
+flask-cors
